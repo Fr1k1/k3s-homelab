@@ -6,6 +6,7 @@ resources:
   - ingress.yaml
   - sealed-secret.yaml
   - reload-trigger.yaml
+  - purge-guest-photos-cronjob.yaml
 images:
   - name: ghcr.io/fosleen/vjencanja-backend
-    digest: sha256:61c835e64d908f52074521e4269f55230ee6b997692b502c749049ec4cd56c32
+    digest: sha256:10c657467293fc719dd6bf190c516d7599a4c18eba4025311284cb8107dcfb98
