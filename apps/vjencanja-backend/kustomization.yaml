@@ -9,4 +9,4 @@ resources:
   - purge-guest-photos-cronjob.yaml
 images:
   - name: ghcr.io/fosleen/vjencanja-backend
-    digest: sha256:1596b193cad9e98dc911ff52454ee0fe8b28a6f8f5668920b55ca7eaeb38f9d2
+    digest: sha256:3fe9b4db3fa3bb896de9b3a4da06f87eec30767c382cbf98ba6f91e2d83b0b4e
